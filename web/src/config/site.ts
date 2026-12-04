@@ -14,7 +14,7 @@ export const SITE = {
     oracle: "0xB6be33897B40B163753Ea0076ECf0c191Dd89C20" as `0x${string}` | "",
     feeVault: "0xf13ac5bf90BFc73a7be28c8ca68DDFE74D172CE6" as `0x${string}` | "",
     /** The $TICK token, once launched on Montra. */
-    token: "" as `0x${string}` | "",
+    token: "0x0a6448e8871e3aA52709d6CB8d3ab6C781450e98" as `0x${string}` | "",
   },
   /** Block Oracle was deployed at. */
   deployBlock: 17188953,
