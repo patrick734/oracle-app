@@ -11,13 +11,13 @@ export const SITE = {
 
   /** On-chain addresses on Elysium mainnet (chain 99901). Empty = not deployed yet. */
   addresses: {
-    oracle: "" as `0x${string}` | "",
-    feeVault: "" as `0x${string}` | "",
+    oracle: "0xB6be33897B40B163753Ea0076ECf0c191Dd89C20" as `0x${string}` | "",
+    feeVault: "0xf13ac5bf90BFc73a7be28c8ca68DDFE74D172CE6" as `0x${string}` | "",
     /** The $TICK token, once launched on Montra. */
     token: "" as `0x${string}` | "",
   },
   /** Block Oracle was deployed at. */
-  deployBlock: 0,
+  deployBlock: 17188953,
 
   /** ElyNames on Elysium, for showing names next to wallets. */
   elyNames: {
